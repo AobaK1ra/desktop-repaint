@@ -1,3 +1,4 @@
 DesktopRepaint.exe
 *.pdb
 *.obj
+dist/
